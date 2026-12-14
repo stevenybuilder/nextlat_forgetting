@@ -14,3 +14,11 @@ How much of an old path does a transformer retain when a new graph has the same 
 Training uses a single GPU, AdamW (betas 0.9 and 0.95, weight decay 0.01, gradient norm cap 1), learning rate 0.001 for task A and 0.0005 for task B. Task A uses the upstream NextLat loss with answer and EOS cross-entropy, hidden-state prediction and KL, with no document packing. Task B uses only answer and EOS cross-entropy. Each step draws with replacement. Scoring requires all five target nodes to be greedy argmaxes under their correct prefixes. This gives exactly the same success indicator as free greedy decoding for a causal model. EOS is excluded from scoring.
 
 These are training-set retention and acquisition tests on synthetic graphs. They do not measure performance on unseen graphs, human preferences, or language-model memory. The comparison concerns the supplied graph constructions. Edge overlap also changes which parts of the original path can be preserved.
+
+## Follow-up after the initial learning check
+
+The first seed learned 1,744 of the 2,000 paired paths and 1,752 of the 2,000 controls after 2,000 updates. This fell below the 90% minimum, before any retention comparison. The [original plan and runner](https://github.com/stevenybuilder/nextlat_forgetting/tree/bf618f7e1c4d5ea4719217f9b12665e403ab5670/continual) and the original learning curves are retained.
+
+For the follow-up, rerun **all three seeds** from initialization with the original schedule through step 2,000, then reduce the learning rate to 0.0002 for up to 2,000 more steps. Keep the original stopping threshold, all paired fine-tuning conditions, data, and metrics fixed. The initial and extended runs share seeds and data. Only the extended runs enter the comparison. Save per-graph correctness to audit the counts.
+
+No random seed is replaced. The results describe memory for previously trained examples. A correct route must contain all five nodes in order.

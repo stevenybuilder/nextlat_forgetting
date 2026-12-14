@@ -9,6 +9,7 @@ import sys
 import time
 from pathlib import Path
 
+import numpy as np
 import torch
 import torch.nn.functional as F
 
@@ -105,6 +106,8 @@ def train_steps(agent, seed, data, steps, pretrain, extra=None):
         replay = torch.randint(len(extra), (steps, 32), generator=gen).cuda()
     start = time.monotonic()
     for i, ids in enumerate(indices):
+        if pretrain and i == 2000:
+            optimizer.param_groups[0]["lr"] = 0.0002
         x = data[ids]
         if extra is not None:
             x = torch.cat((x, extra[replay[i]]))
@@ -166,7 +169,7 @@ def run(seed, out, smoke):
         meta = prev
         assert meta["parent_sha256"] == sha(checkpoint)
     else:
-        for step in train_steps(agent, seed, torch.cat((a, controls)), 4 if smoke else 2000, True):
+        for step in train_steps(agent, seed, torch.cat((a, controls)), 4 if smoke else 4000, True):
             e = dict(
                 step=step,
                 paired=int(correct(model, a).sum()),
@@ -205,14 +208,23 @@ def run(seed, out, smoke):
             now, ctrl = correct(model, a), correct(model, controls)
             if step == 0:
                 assert torch.equal(now, before) and torch.equal(ctrl, ctrl_before)
+            learned = correct(model, stream)
+            # Pack a bit per graph, in the same order used by load_banks.
+            flags = {"old": now, "controls": ctrl, "new": learned}
+            raw = b"".join(
+                np.packbits(flags[name].cpu().numpy()).tobytes()
+                for name in ("old", "controls", "new")
+            )
+            (out / f"{arm}-{step}.bits").write_bytes(raw)
             return dict(
+                flags_sha256=hashlib.sha256(raw).hexdigest(),
                 arm=arm,
                 step=step,
                 old_correct=int(now.sum()),
                 forgotten=int((before & ~now).sum()),
                 control_correct=int(ctrl.sum()),
                 control_forgotten=int((ctrl_before & ~ctrl).sum()),
-                new_correct=int(correct(model, stream).sum()),
+                new_correct=int(learned.sum()),
             )
 
         results = [score(0)]
