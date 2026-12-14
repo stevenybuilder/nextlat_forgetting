@@ -1,9 +1,15 @@
 # Current status
 
+## December 2026
+
+The [sequential fine-tuning study](../continual/README.md) tests retention with three four-layer NextLat models on the original CFS-2 graphs. It includes a separate 256-pair replay experiment. The eight-seed design and the earlier 12-layer Path-Star models remain separate.
+
+## August 2026 archive
+
 Snapshot: **2026-08-29**. This page is a lifecycle summary, not a result report or compute
 authorization.
 
-## Where the project is now
+### Project scope in August
 
 The repository has been reset around four plainly stated studies. The active design incorporates
 NextLat v4, the Belief State Transformer, multi-token and joint-token prediction, future-summary

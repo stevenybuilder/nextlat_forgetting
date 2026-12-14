@@ -1,5 +1,9 @@
 # Documentation index
 
+[Continual learning results](../continual/README.md) · [Reproduction notebook](../continual/retention.ipynb) · [Study design](../continual/PROTOCOL.md)
+
+## Earlier work
+
 The active documentation is intentionally small. Numbered decision chains, paper mirrors,
 provider incident notes, and superseded drafts from the earlier program were removed from the
 working tree so they do not look like current scientific authority. They remain recoverable from

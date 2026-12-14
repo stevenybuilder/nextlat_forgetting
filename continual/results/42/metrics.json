@@ -1,0 +1,262 @@
+{
+  "cuda": "13.0",
+  "device": "Tesla T4",
+  "evals": [
+    {
+      "arm": "high_different",
+      "control_correct": 1998,
+      "control_forgotten": 0,
+      "flags_sha256": "3efeb9af48cc44812381b7237651e34d3a2354fdf5aecc13291212d9d2e02906",
+      "forgotten": 0,
+      "new_correct": 0,
+      "old_correct": 1997,
+      "step": 0
+    },
+    {
+      "arm": "high_different",
+      "control_correct": 35,
+      "control_forgotten": 1963,
+      "flags_sha256": "f3096b83473cbb7bb9a8f453c0da448e86cbe8a4854df9e8b9975d9a2c0a54ce",
+      "forgotten": 1967,
+      "new_correct": 6,
+      "old_correct": 30,
+      "step": 50
+    },
+    {
+      "arm": "high_different",
+      "control_correct": 17,
+      "control_forgotten": 1981,
+      "flags_sha256": "33632f1fa167036848a3be16336c6c013037e0ccf6c7c5e42da5854226a62548",
+      "forgotten": 1988,
+      "new_correct": 174,
+      "old_correct": 9,
+      "step": 250
+    },
+    {
+      "arm": "low_different",
+      "control_correct": 1998,
+      "control_forgotten": 0,
+      "flags_sha256": "3efeb9af48cc44812381b7237651e34d3a2354fdf5aecc13291212d9d2e02906",
+      "forgotten": 0,
+      "new_correct": 0,
+      "old_correct": 1997,
+      "step": 0
+    },
+    {
+      "arm": "low_different",
+      "control_correct": 59,
+      "control_forgotten": 1939,
+      "flags_sha256": "4466c680a2f278add2500d3427182ca0bb2a750391155268b6ca540af80e661b",
+      "forgotten": 1939,
+      "new_correct": 10,
+      "old_correct": 59,
+      "step": 50
+    },
+    {
+      "arm": "low_different",
+      "control_correct": 51,
+      "control_forgotten": 1947,
+      "flags_sha256": "6757d50a13745fa6ba7b1a1b86e27265363f85f1be20c8b101aec188b13d0e3d",
+      "forgotten": 1916,
+      "new_correct": 454,
+      "old_correct": 81,
+      "step": 250
+    },
+    {
+      "arm": "high_same",
+      "control_correct": 1998,
+      "control_forgotten": 0,
+      "flags_sha256": "8c2915db74f0b902faf88e96ed062741198346b309836b873b6d5f242ef3237a",
+      "forgotten": 0,
+      "new_correct": 4512,
+      "old_correct": 1997,
+      "step": 0
+    },
+    {
+      "arm": "high_same",
+      "control_correct": 1872,
+      "control_forgotten": 128,
+      "flags_sha256": "61137a9dd21abbbbdec3a214f503aac212d21fa3c9b548f3c11db8fe749a3378",
+      "forgotten": 43,
+      "new_correct": 4636,
+      "old_correct": 1955,
+      "step": 50
+    },
+    {
+      "arm": "high_same",
+      "control_correct": 1402,
+      "control_forgotten": 596,
+      "flags_sha256": "633244ed46b4360ad9f57bb8452fae079f881f396a9b898df0b438e84a976290",
+      "forgotten": 16,
+      "new_correct": 4914,
+      "old_correct": 1984,
+      "step": 250
+    },
+    {
+      "arm": "low_same",
+      "control_correct": 1998,
+      "control_forgotten": 0,
+      "flags_sha256": "268b729c953717257e50da0a6dd8a557563555810cdde603cc375273cb6d9e42",
+      "forgotten": 0,
+      "new_correct": 2469,
+      "old_correct": 1997,
+      "step": 0
+    },
+    {
+      "arm": "low_same",
+      "control_correct": 1755,
+      "control_forgotten": 244,
+      "flags_sha256": "373951d877ae8b60e39f2ccfced072a6cc8b3f5cba532b9f5589902f2b53b134",
+      "forgotten": 66,
+      "new_correct": 4053,
+      "old_correct": 1933,
+      "step": 50
+    },
+    {
+      "arm": "low_same",
+      "control_correct": 1042,
+      "control_forgotten": 957,
+      "flags_sha256": "06a50666c1588dde964dd89c580ac36efc833b652fe4f9fd7e79a8762e2e3d74",
+      "forgotten": 23,
+      "new_correct": 4868,
+      "old_correct": 1977,
+      "step": 250
+    },
+    {
+      "arm": "replay_paired",
+      "control_correct": 1998,
+      "control_forgotten": 0,
+      "flags_sha256": "3efeb9af48cc44812381b7237651e34d3a2354fdf5aecc13291212d9d2e02906",
+      "forgotten": 0,
+      "new_correct": 0,
+      "old_correct": 1997,
+      "step": 0
+    },
+    {
+      "arm": "replay_paired",
+      "control_correct": 184,
+      "control_forgotten": 1814,
+      "flags_sha256": "5df2adcfbce4a647d2853a04eb8c891c9781fb3bae58a5cd3f451196b2aed448",
+      "forgotten": 1766,
+      "new_correct": 4,
+      "old_correct": 231,
+      "step": 50
+    },
+    {
+      "arm": "replay_paired",
+      "control_correct": 251,
+      "control_forgotten": 1747,
+      "flags_sha256": "3fcb24dd7ad85f729b4948b2eec1c22e8610f2e6b6d66ce410281a4ff455fcc5",
+      "forgotten": 1322,
+      "new_correct": 401,
+      "old_correct": 677,
+      "step": 250
+    },
+    {
+      "arm": "replay_controls",
+      "control_correct": 1998,
+      "control_forgotten": 0,
+      "flags_sha256": "3efeb9af48cc44812381b7237651e34d3a2354fdf5aecc13291212d9d2e02906",
+      "forgotten": 0,
+      "new_correct": 0,
+      "old_correct": 1997,
+      "step": 0
+    },
+    {
+      "arm": "replay_controls",
+      "control_correct": 398,
+      "control_forgotten": 1600,
+      "flags_sha256": "779f7eb4b4975848c47b27bf8e8b88520ca2821a4592229596275c33dcdb6d87",
+      "forgotten": 1798,
+      "new_correct": 4,
+      "old_correct": 200,
+      "step": 50
+    },
+    {
+      "arm": "replay_controls",
+      "control_correct": 1494,
+      "control_forgotten": 505,
+      "flags_sha256": "1a9a20f9c820968fa5148c156266bf19b149c870c7b719653d7b654e5a553531",
+      "forgotten": 1909,
+      "new_correct": 701,
+      "old_correct": 88,
+      "step": 250
+    }
+  ],
+  "inputs": {
+    "global_controls.jsonl": "5c558f5ed2787177999b0210f4068dd14d22340d9eac084f007afd6f7e4a0555",
+    "retention.jsonl": "152e38966983781a81dffa6105d1ec55e1f720d3fa2874c3f73126368a4cde1e",
+    "updates_high_different.jsonl": "f330ddb31134270b0528dc619782da56f1cd25289bcc0108b1bad8b87b1bc7a0",
+    "updates_high_same.jsonl": "1462219e85ef7161c0ba8e0905fb0ff3c24af76c1e471192cf17bf99bc9b2478",
+    "updates_low_different.jsonl": "e22df86453f1f5849c20024d1e8a24a9523b1311096e6322f588b96af5dc58f8",
+    "updates_low_same.jsonl": "88ffb31e843976e2832ea21dcabffbef6dcf492b12ea73ab84d378598d59d4c8"
+  },
+  "learning": [
+    {
+      "controls": 0,
+      "paired": 0,
+      "step": 200
+    },
+    {
+      "controls": 0,
+      "paired": 1,
+      "step": 400
+    },
+    {
+      "controls": 14,
+      "paired": 14,
+      "step": 600
+    },
+    {
+      "controls": 326,
+      "paired": 309,
+      "step": 800
+    },
+    {
+      "controls": 1044,
+      "paired": 999,
+      "step": 1000
+    },
+    {
+      "controls": 1458,
+      "paired": 1423,
+      "step": 1200
+    },
+    {
+      "controls": 1566,
+      "paired": 1543,
+      "step": 1400
+    },
+    {
+      "controls": 1687,
+      "paired": 1670,
+      "step": 1600
+    },
+    {
+      "controls": 1755,
+      "paired": 1782,
+      "step": 1800
+    },
+    {
+      "controls": 1784,
+      "paired": 1807,
+      "step": 2000
+    },
+    {
+      "controls": 1998,
+      "paired": 1997,
+      "step": 2200
+    }
+  ],
+  "parameters": 945792,
+  "parent_sha256": "adf97a2d2862e46115071586402beeec4b0d79a2b4e425be3e4f3539fce13eab",
+  "peak_allocated_bytes": 509673472,
+  "protocol_sha256": "883f8343c9ec2f393aa2f1629f7a92ead485987a9be56268cd941cf46474b7e7",
+  "python": "3.13.18",
+  "runner_sha256": "a1948381724ff2b7917619f4a43c7b73e6020e5cea9ac693429ba2cf98d75f4c",
+  "seed": 42,
+  "smoke": false,
+  "status": "complete",
+  "torch": "2.14.1+cu130",
+  "wall_seconds": 141.42
+}

@@ -1,0 +1,73 @@
+{
+  "cuda": "13.0",
+  "device": "Tesla T4",
+  "evals": [],
+  "inputs": {
+    "global_controls.jsonl": "5c558f5ed2787177999b0210f4068dd14d22340d9eac084f007afd6f7e4a0555",
+    "retention.jsonl": "152e38966983781a81dffa6105d1ec55e1f720d3fa2874c3f73126368a4cde1e",
+    "updates_high_different.jsonl": "f330ddb31134270b0528dc619782da56f1cd25289bcc0108b1bad8b87b1bc7a0",
+    "updates_high_same.jsonl": "1462219e85ef7161c0ba8e0905fb0ff3c24af76c1e471192cf17bf99bc9b2478",
+    "updates_low_different.jsonl": "e22df86453f1f5849c20024d1e8a24a9523b1311096e6322f588b96af5dc58f8",
+    "updates_low_same.jsonl": "88ffb31e843976e2832ea21dcabffbef6dcf492b12ea73ab84d378598d59d4c8"
+  },
+  "learning": [
+    {
+      "controls": 0,
+      "paired": 0,
+      "step": 200
+    },
+    {
+      "controls": 0,
+      "paired": 0,
+      "step": 400
+    },
+    {
+      "controls": 0,
+      "paired": 0,
+      "step": 600
+    },
+    {
+      "controls": 25,
+      "paired": 31,
+      "step": 800
+    },
+    {
+      "controls": 388,
+      "paired": 370,
+      "step": 1000
+    },
+    {
+      "controls": 1076,
+      "paired": 1050,
+      "step": 1200
+    },
+    {
+      "controls": 1406,
+      "paired": 1389,
+      "step": 1400
+    },
+    {
+      "controls": 1551,
+      "paired": 1576,
+      "step": 1600
+    },
+    {
+      "controls": 1609,
+      "paired": 1651,
+      "step": 1800
+    },
+    {
+      "controls": 1715,
+      "paired": 1715,
+      "step": 2000
+    }
+  ],
+  "parameters": 945792,
+  "protocol_sha256": "42e2e5f3dd7234f8c5b499e52d4872dc6867f15d4a2cafbad4cd5eec2faf7a98",
+  "python": "3.13.18",
+  "runner_sha256": "bf2735c97e5944d2e0e4300ae33374f6dcdb9dfa7cf10276e2b8e073d19bb073",
+  "seed": 43,
+  "smoke": false,
+  "status": "did_not_learn",
+  "torch": "2.14.1+cu130"
+}
